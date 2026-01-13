@@ -1,0 +1,60 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Color Match Game</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Color Matching Game</h1>
+      <p id="score-display">Score: 0</p>
+      <div id="game-container"></div>
+
+      <div class="difficulty-buttons">
+        <button><a href="./index.html">Easy</a></button>
+        <button><a href="./medium.html">Medium</a></button>
+        <button><a href="./hard.html">Hard</a></button>
+      </div>
+
+      <p class="instructions">
+        Match the colors by clicking on pairs. Try to find all matches with the
+        fewest attempts!
+      </p>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Color Match Game - Easy</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Color Matching Game</h1>
+      <div class="difficulty-indicator">
+        <span class="difficulty-badge easy">Easy Level</span>
+      </div>
+      <p id="score-display">Score: 0</p>
+      <div id="game-container" class="easy-grid"></div>
+      
+      <div class="difficulty-buttons">
+        <button class="active"><a href="./index.html">Easy</a></button>
+        <button><a href="./medium.html">Medium</a></button>
+        <button><a href="./hard.html">Hard</a></button>
+      </div>
+      
+      <p class="instructions">
+        Easy Level: 4 grid • No time limit • No lives<br>
+        Match all pairs to win!
+      </p>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

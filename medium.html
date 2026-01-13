@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Color Match Game - Medium</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Color Matching Game</h1>
+      <div class="game-info">
+        <p id="score-display">Score: 0</p>
+        <p id="timer">Time: 60s</p>
+        <p id="lives">Lives: 3</p>
+      </div>
+      <div class="difficulty-indicator">
+        <span class="difficulty-badge medium">Medium Level</span>
+      </div>
+      <div id="game-container" class="medium-grid"></div>
+      
+      <div class="controls">
+        <button id="reset-btn">Reset Game</button>
+        <button id="hint-btn">Hint (3 left)</button>
+      </div>
+      
+      <div class="difficulty-buttons">
+        <button><a href="./index.html">Easy</a></button>
+        <button class="active"><a href="./medium.html">Medium</a></button>
+        <button><a href="./hard.html">Hard</a></button>
+      </div>
+      
+      <p class="instructions">
+        Medium Level: 4x4 grid • 60 seconds • 3 lives<br>
+        Match all pairs before time runs out!
+      </p>
+    </div>
+    <script src="./app-medium.js"></script>
+  </body>
+</html>
